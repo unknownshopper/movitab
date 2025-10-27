@@ -1,0 +1,1070 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.91404575089018,
+          17.99711637194471
+        ]
+      },
+      "properties": {
+        "name": "Mercado Pino Suárez"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.91341274956267,
+          17.996891886083382
+        ]
+      },
+      "properties": {
+        "name": "pin02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9138150809149,
+          17.995820472354644
+        ]
+      },
+      "properties": {
+        "name": "pin03"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.91457146385713,
+          17.996095979363652
+        ]
+      },
+      "properties": {
+        "name": "Hermanos Bastar Sozaya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.91568189838927,
+          17.996575564612023
+        ]
+      },
+      "properties": {
+        "name": "FRANCISCO .I MADERO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.91633903939329,
+          17.995070478405
+        ]
+      },
+      "properties": {
+        "name": "FRANCISCO .I MADERO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.91690498570009,
+          17.992361292177556
+        ]
+      },
+      "properties": {
+        "name": "FRANCISCO .I MADERO Y AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.91751652935548,
+          17.992606192120363
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.91854649761717,
+          17.992953133124047
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y JUAN ALVAREZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.92197257278987,
+          17.994177625330245
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y MINA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.925128638949,
+          17.995279661048453
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y DOMINGO BORREGO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.92756944915256,
+          17.996075571451815
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y PAGÉS LLERGO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.928946316556,
+          17.995463332998767
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ LIDIA ESTHER"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93020695479302,
+          17.994764358166865
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ PARQUE CUAUHTEMOC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9316821699149,
+          17.993682727264634
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93321102905338,
+          17.992499048281516
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ  ALIJADORES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93335407981887,
+          17.99228306028354
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y PASEO TABASCO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93358474979415,
+          17.99122692491759
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93367594490066,
+          17.99057895467969
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ CURVA DEL DIABLO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93374031791701,
+          17.99045650334377
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ CURVA DEL DIABLO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93459326038375,
+          17.990119761731766
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ EL AGUILA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9366388916833,
+          17.989259196966543
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ EL AGUILA 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93855577711385,
+          17.988464956751045
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93881863359731,
+          17.988444547956448
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93963938955586,
+          17.988643533603113
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ SEP"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9402938485555,
+          17.98867414675961
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94100731615346,
+          17.988347606149873
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94189959790403,
+          17.987527850550197
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94296711709194,
+          17.98651250476474
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ RECREATIVO DE ATASTA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94409185652059,
+          17.985527766839926
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94481068853658,
+          17.9849614124877
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94574409727376,
+          17.98432362387936
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ FUENTE DEL CHORRO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94591575865071,
+          17.984185861237297
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y 27 DE FEBRERO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94662922624867,
+          17.983721549318428
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94742494814729,
+          17.982954496342188
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y REFORMA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.94882506125306,
+          17.98156664960225
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ PARQUE DE ATASTA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.95116394751405,
+          17.979144694739908
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ PANTEÓN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.95167714357378,
+          17.978345306675287
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ PALMITAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.95226186513902,
+          17.977294190425738
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9527786376275,
+          17.97651350294824
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ HOSPITAL DE LA MUJER"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.95325607083215,
+          17.975896094067636
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ UJAT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.95454889557733,
+          17.974492884038394
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ NIÑO ARTILLERO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.95604020411703,
+          17.972674647222078
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y NICOLÁS BRAVO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.95744746999846,
+          17.97099926797838
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ PARQUE TAMULTÉ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.95862227754698,
+          17.969604523721433
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9600116618167,
+          17.96787468523466
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96134203748807,
+          17.96618905423985
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ E IGNACIO GUTIÉRREZ GÓMEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96169608907803,
+          17.965704283578955
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y PERIFÉRICO CARLOS PELLICER CÁMARA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96253293829069,
+          17.964734738267307
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96358078783669,
+          17.96339267466317
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96374172037761,
+          17.963122219547042
+        ]
+      },
+      "properties": {
+        "name": "AV. GREGORIO MÈNDEZ Y EJIDO SIGLO XX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96411722963967,
+          17.964091773705952
+        ]
+      },
+      "properties": {
+        "name": "EJIDO SIGLO XX "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96455174750011,
+          17.96486231032278
+        ]
+      },
+      "properties": {
+        "name": "EJIDO SIGLO XX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9651471982288,
+          17.965488262644122
+        ]
+      },
+      "properties": {
+        "name": "EJIDO SIGLO XX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96613425114631,
+          17.966166942026693
+        ]
+      },
+      "properties": {
+        "name": "EJIDO SIGLO XX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96759337285039,
+          17.9668150018612
+        ]
+      },
+      "properties": {
+        "name": "EJIDO SIGLO XX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96895057061192,
+          17.967197713245543
+        ]
+      },
+      "properties": {
+        "name": "EJIDO SIGLO XX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.97104448167376,
+          17.967779432962075
+        ]
+      },
+      "properties": {
+        "name": "EJIDO SIGLO XX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.97300607031502,
+          17.967903600853806
+        ]
+      },
+      "properties": {
+        "name": "EJIDO SIGLO XX"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.97407895392098,
+          17.967449451733675
+        ]
+      },
+      "properties": {
+        "name": "EJIDO SIGLO XX Y LOS MANGOS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.97378569895956,
+          17.963734570161012
+        ]
+      },
+      "properties": {
+        "name": "LOS MANGO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9735764866564,
+          17.960518004869037
+        ]
+      },
+      "properties": {
+        "name": "LOS MANGOS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -92.91404575089018,
+            17.99711637194471
+          ],
+          [
+            -92.91341274956267,
+            17.996891886083382
+          ],
+          [
+            -92.9138150809149,
+            17.995820472354644
+          ],
+          [
+            -92.91457146385713,
+            17.996095979363652
+          ],
+          [
+            -92.91568189838927,
+            17.996575564612023
+          ],
+          [
+            -92.91633903939329,
+            17.995070478405
+          ],
+          [
+            -92.91690498570009,
+            17.992361292177556
+          ],
+          [
+            -92.91751652935548,
+            17.992606192120363
+          ],
+          [
+            -92.91854649761717,
+            17.992953133124047
+          ],
+          [
+            -92.92197257278987,
+            17.994177625330245
+          ],
+          [
+            -92.925128638949,
+            17.995279661048453
+          ],
+          [
+            -92.92756944915256,
+            17.996075571451815
+          ],
+          [
+            -92.928946316556,
+            17.995463332998767
+          ],
+          [
+            -92.93020695479302,
+            17.994764358166865
+          ],
+          [
+            -92.9316821699149,
+            17.993682727264634
+          ],
+          [
+            -92.93321102905338,
+            17.992499048281516
+          ],
+          [
+            -92.93335407981887,
+            17.99228306028354
+          ],
+          [
+            -92.93358474979415,
+            17.99122692491759
+          ],
+          [
+            -92.93367594490066,
+            17.99057895467969
+          ],
+          [
+            -92.93374031791701,
+            17.99045650334377
+          ],
+          [
+            -92.93459326038375,
+            17.990119761731766
+          ],
+          [
+            -92.9366388916833,
+            17.989259196966543
+          ],
+          [
+            -92.93855577711385,
+            17.988464956751045
+          ],
+          [
+            -92.93881863359731,
+            17.988444547956448
+          ],
+          [
+            -92.93963938955586,
+            17.988643533603113
+          ],
+          [
+            -92.9402938485555,
+            17.98867414675961
+          ],
+          [
+            -92.94100731615346,
+            17.988347606149873
+          ],
+          [
+            -92.94189959790403,
+            17.987527850550197
+          ],
+          [
+            -92.94296711709194,
+            17.98651250476474
+          ],
+          [
+            -92.94409185652059,
+            17.985527766839926
+          ],
+          [
+            -92.94481068853658,
+            17.9849614124877
+          ],
+          [
+            -92.94574409727376,
+            17.98432362387936
+          ],
+          [
+            -92.94591575865071,
+            17.984185861237297
+          ],
+          [
+            -92.94662922624867,
+            17.983721549318428
+          ],
+          [
+            -92.94742494814729,
+            17.982954496342188
+          ],
+          [
+            -92.94882506125306,
+            17.98156664960225
+          ],
+          [
+            -92.95116394751405,
+            17.979144694739908
+          ],
+          [
+            -92.95167714357378,
+            17.978345306675287
+          ],
+          [
+            -92.95226186513902,
+            17.977294190425738
+          ],
+          [
+            -92.9527786376275,
+            17.97651350294824
+          ],
+          [
+            -92.95325607083215,
+            17.975896094067636
+          ],
+          [
+            -92.95454889557733,
+            17.974492884038394
+          ],
+          [
+            -92.95604020411703,
+            17.972674647222078
+          ],
+          [
+            -92.95744746999846,
+            17.97099926797838
+          ],
+          [
+            -92.95862227754698,
+            17.969604523721433
+          ],
+          [
+            -92.9600116618167,
+            17.96787468523466
+          ],
+          [
+            -92.96134203748807,
+            17.96618905423985
+          ],
+          [
+            -92.96169608907803,
+            17.965704283578955
+          ],
+          [
+            -92.96253293829069,
+            17.964734738267307
+          ],
+          [
+            -92.96358078783669,
+            17.96339267466317
+          ],
+          [
+            -92.96374172037761,
+            17.963122219547042
+          ],
+          [
+            -92.96411722963967,
+            17.964091773705952
+          ],
+          [
+            -92.96455174750011,
+            17.96486231032278
+          ],
+          [
+            -92.9651471982288,
+            17.965488262644122
+          ],
+          [
+            -92.96613425114631,
+            17.966166942026693
+          ],
+          [
+            -92.96759337285039,
+            17.9668150018612
+          ],
+          [
+            -92.96895057061192,
+            17.967197713245543
+          ],
+          [
+            -92.97104448167376,
+            17.967779432962075
+          ],
+          [
+            -92.97300607031502,
+            17.967903600853806
+          ],
+          [
+            -92.97407895392098,
+            17.967449451733675
+          ],
+          [
+            -92.97378569895956,
+            17.963734570161012
+          ],
+          [
+            -92.9735764866564,
+            17.960518004869037
+          ]
+        ]
+      },
+      "properties": {
+        "name": "ruta"
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* --- POI marker styles --- */
+.poi-icon {
+  background: transparent;
+}
+.poi-icon .dot {
+  width: 12px;
+  height: 12px;
+  background: #2ecc71; /* verde */
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.3);
+  display: block;
+}
+.poi-icon .dot.start { background: #3498db; }
+.poi-icon .dot.end { background: #e74c3c; }
+
+/* Optional: make tooltips a bit clearer */
+.leaflet-tooltip {
+  background: rgba(0,0,0,0.8);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}
+
+/* --- Sidebar styles --- */
+.sidebar {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 280px;
+  max-height: calc(100vh - 24px);
+  overflow: auto;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+  z-index: 1000;
+}
+.sidebar h3 {
+  margin: 6px 0 8px;
+  font-size: 16px;
+}
+.sidebar .row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.sidebar input[type="text"] {
+  flex: 1;
+  padding: 4px 6px;
+  border-radius: 4px;
+  border: none;
+}
+.sidebar button {
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: none;
+  background: #2ecc71;
+  color: #000;
+  cursor: pointer;
+}
+.sidebar .danger { background: #e74c3c; color: #fff; }
+.sidebar .secondary { background: #bdc3c7; color: #000; }
